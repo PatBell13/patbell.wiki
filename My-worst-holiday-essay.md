@@ -12,6 +12,8 @@ The range of papers that we write comprises essays, research papers, book and fi
 
 Useful Sources:
 <a href="https://www.heredis.com/forums/en/viewtopic.php?f=7&t=10403">Write paper for you</a>
+
 <a href="https://mlodziezowy.pl/forum/viewtopic.php?f=12&t=22397&sid=ea48ee52b101b7b8be53510044c083b3">Where you can buy essay ?</a>
+
 <a href="https://espritgames.com/forum/topic/case-study-topics/">Case study topic</a>
 
