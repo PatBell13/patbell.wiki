@@ -11,6 +11,7 @@ Unfortunately without early realization, my friends didn’t have enough money i
 The range of papers that we write comprises essays, research papers, book and film reviews, term papers, thesis statements, dissertations, cover letters, resumes and a lot of other types. Order any paper you need at Writemypaperbro.
 
 Useful Sources:
+
 <a href="https://www.heredis.com/forums/en/viewtopic.php?f=7&t=10403">Write paper for you</a>
 
 <a href="https://mlodziezowy.pl/forum/viewtopic.php?f=12&t=22397&sid=ea48ee52b101b7b8be53510044c083b3">Where you can buy essay ?</a>
